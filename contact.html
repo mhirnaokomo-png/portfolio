@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact - Portfolio de Vivaldy-Mhirna-Clode OKOMO ONDO</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="entete">
+      <span class="logo">Vivaldy-Mhirna-Clode OKOMO ONDO</span>
+      <nav>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="parcours.html">Mon parcours</a></li>
+          <li><a href="contact.html" class="actif">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Me contacter</h2>
+      <form action="mailto:mhirnaokomo@gmail.com" method="post" enctype="text/plain">
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" name="nom" required>
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="objet">Objet</label>
+        <select id="objet" name="objet" required>
+          <option value="">Choisir un objet</option>
+          <option value="question">Question</option>
+          <option value="projet">Proposition de projet</option>
+          <option value="autre">Autre</option>
+        </select>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+
+        <button type="submit">Envoyer</button>
+      </form>
+    </section>
+
+    <!-- Coordonnées -->
+    <section class="coordonnees">
+      <h2>Mes coordonnées</h2>
+      <p>E-mail : <a href="mailto:mhirnaokomo@gmail.com">mhirnaokomo@gmail.com</a></p>
+      <p>Gi tHub : <a href="https://github.com/mhirnaokomo-png" target="_blank" rel="noopener">mhirnaokomo-png</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Vivaldy-Mhirna-Clode OKOMO ONDO - <a href="mailto:mhirnaokomo@gmail.com">mhirnaokomo@gmail.com</a></p>
+  </footer>
+</body>
+</html>

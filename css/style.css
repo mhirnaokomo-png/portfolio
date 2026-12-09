@@ -1,0 +1,326 @@
+/* ==========================================================
+   style.css - Portfolio INPTIC (fichier CSS unique)
+   ========================================================== */
+
+/* 1. Variables CSS (déclarées une seule fois) */
+:root {
+  --couleur-fond: #f6f7fb;
+  --couleur-texte: #1d2433;
+  --couleur-principale: #1f2fbf;
+  --couleur-accent: #f2b705;
+  --couleur-carte: #ffffff;
+  --couleur-bordure: #d9dcea;
+  --rayon: 10px;
+}
+
+/* 2. Base */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+  color: var(--couleur-texte);
+  background: var(--couleur-fond);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2, h3, nav, button, label, th {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* 3. En-tête et menu (Flexbox) */
+header {
+  background: var(--couleur-principale);
+  color: #ffffff;
+}
+
+.entete {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.2rem;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 8px;
+}
+
+nav a {
+  display: block;
+  padding: 8px 16px;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background 0.3s, color 0.3s;
+}
+
+nav a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Page active */
+nav a.actif {
+  background: var(--couleur-accent);
+  color: var(--couleur-texte);
+  font-weight: bold;
+}
+
+/* 4. Section de présentation */
+.presentation {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  margin-bottom: 40px;
+}
+
+.presentation img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid var(--couleur-accent);
+}
+
+.presentation h1 {
+  margin: 0 0 8px;
+  font-size: 2.2rem;
+  color: var(--couleur-principale);
+}
+
+.presentation p {
+  margin: 0 0 16px;
+}
+
+/* Boutons */
+.bouton,
+button {
+  display: inline-block;
+  padding: 10px 22px;
+  background: var(--couleur-principale);
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.bouton:hover,
+button:hover {
+  background: var(--couleur-accent);
+  color: var(--couleur-texte);
+  transform: translateY(-2px);
+}
+
+/* 5. Cartes (Grid) */
+h2 {
+  color: var(--couleur-principale);
+  border-bottom: 3px solid var(--couleur-accent);
+  padding-bottom: 6px;
+}
+
+.cartes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.carte {
+  background: var(--couleur-carte);
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--rayon);
+  padding: 20px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.carte:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(31, 47, 191, 0.15);
+}
+
+.carte .icone {
+  font-size: 2rem;
+}
+
+.carte h3 {
+  margin: 8px 0;
+}
+
+/* 6. Tableau */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--couleur-carte);
+}
+
+caption {
+  text-align: left;
+  font-weight: bold;
+  padding: 8px 0;
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+  border: 1px solid var(--couleur-bordure);
+}
+
+th {
+  background: var(--couleur-principale);
+  color: #ffffff;
+}
+
+tbody tr {
+  transition: background 0.3s;
+}
+
+tbody tr:hover {
+  background: #eef0ff;
+}
+
+/* 7. Compétences et listes */
+.competence {
+  margin-bottom: 14px;
+}
+
+.competence label {
+  display: block;
+  font-weight: bold;
+}
+
+progress {
+  width: 100%;
+  height: 16px;
+  accent-color: var(--couleur-principale);
+}
+
+.interets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+}
+
+.interets li {
+  background: var(--couleur-carte);
+  border: 1px solid var(--couleur-bordure);
+  border-radius: 20px;
+  padding: 6px 16px;
+  transition: background 0.3s;
+}
+
+.interets li:hover {
+  background: var(--couleur-accent);
+}
+
+/* 8. Formulaire */
+form {
+  background: var(--couleur-carte);
+  border: 1px solid var(--couleur-bordure);
+  border-radius: var(--rayon);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 600px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  font-family: inherit;
+  border: 1px solid var(--couleur-bordure);
+  border-radius: 6px;
+  transition: border-color 0.3s;
+}
+
+input:hover, select:hover, textarea:hover,
+input:focus, select:focus, textarea:focus {
+  border-color: var(--couleur-principale);
+  outline: 2px solid var(--couleur-accent);
+}
+
+.coordonnees a {
+  color: var(--couleur-principale);
+  transition: color 0.3s;
+}
+
+.coordonnees a:hover {
+  color: var(--couleur-accent);
+}
+
+/* 9. Pied de page */
+footer {
+  background: var(--couleur-texte);
+  color: #ffffff;
+  text-align: center;
+  padding: 16px 20px;
+}
+
+footer a {
+  color: var(--couleur-accent);
+  transition: color 0.3s;
+}
+
+footer a:hover {
+  color: #ffffff;
+}
+
+/* 10. Responsive : téléphone */
+@media (max-width: 768px) {
+  .entete {
+    flex-direction: column;
+  }
+
+  .presentation {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .cartes {
+    grid-template-columns: 1fr;
+  }
+
+  table {
+    font-size: 0.9rem;
+  }
+
+  th, td {
+    padding: 8px;
+  }
+}
